@@ -2,7 +2,7 @@
   <a href="https://haarness.ai">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Haarness — Power your work with the best AI harness." src="assets/banner-light.png" width="100%">
+      <img alt="Haarness — Open-source AI coding agent." src="assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
@@ -16,12 +16,11 @@
   <img alt="17 interface languages" src="https://img.shields.io/badge/languages-17-eae5dd?style=flat-square&labelColor=232120">
 </p>
 
-**Haarness is an AI assistant that does the work, not just the talking.** You see every step, and it
-asks before anything that matters. It runs on your computer, in the cloud and inside your own apps.
-Describe the outcome in your own words; Haarness plans the steps, uses the right tools and checks its
-own work.
+**Haarness is an open-source AI coding agent that works with any model.** It reads your code, makes the
+change, runs your tests and shows every step, and it asks before anything that matters. Use your ChatGPT or
+GitHub Copilot plan, a key for Claude, GPT, Gemini and more, or a model on your own machine.
 
-### One assistant. Every screen you use.
+### One agent. Everywhere you code.
 
 | Where | What you get |
 | --- | --- |
