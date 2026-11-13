@@ -30,7 +30,7 @@ GitHub Copilot plan, a key for Claude, GPT, Gemini and more, or a model on your 
 | **Your Chrome** | Haarness for Chrome lets agents work in your own signed-in Chrome — every site asks first |
 | **Cloud** | Sessions that keep going when you close the lid, schedules, one account for every model |
 | **Your product** | A versioned server API with TypeScript and Python SDKs |
-| **Your phone** | Haarness for iPhone and Android, coming soon: follow every chat and approve from the Lock Screen or the notification shade |
+| **Your phone** | Follow every chat and approve from the Lock Screen or the notification shade: [Haarness for iPhone](https://apps.apple.com/app/haarness/id6824975500) is on the App Store, Android is coming soon |
 
 ### Install on macOS, Linux and Windows
 
@@ -67,8 +67,8 @@ Or download it from [haarness.ai/download](https://haarness.ai/download): `.dmg`
 | **[haarness](https://github.com/haarness/haarness)** | The agent, terminal app, Desktop, server, SDKs and Haarness for Chrome — free on your computer | Apache 2.0 |
 | **[haarness-router](https://github.com/haarness/haarness-router)** | A stateless, OpenAI-compatible router for every model provider, to host yourself | MIT |
 
-[Haarness Cloud](https://haarness.ai/product/cloud) is the hosted service at haarness.ai. The phone apps for
-[iPhone and iPad](https://haarness.ai/product/ios) and [Android](https://haarness.ai/product/android) are coming soon.
+[Haarness Cloud](https://haarness.ai/product/cloud) is the hosted service at haarness.ai. Haarness for
+[iPhone and iPad](https://apps.apple.com/app/haarness/id6824975500) is free on the App Store, and [Android](https://haarness.ai/product/android) is coming soon.
 Questions? Write to us at **admin@haarness.ai**.
 
 <sub>The Haarness name and logo are trademarks of the Haarness project.</sub>
