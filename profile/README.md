@@ -64,8 +64,8 @@ Or download it from [pengby.com/download](https://pengby.com/download): `.dmg` o
 
 | Project | What it is | License |
 | --- | --- | --- |
-| **[pengby](https://github.com/pengby-ai/pengby)** | The agent, terminal app, Desktop, server, SDKs and Pengby for Chrome — free on your computer | Apache 2.0 |
-| **[pengby-router](https://github.com/pengby-ai/pengby-router)** | A stateless, OpenAI-compatible router for every model provider, to host yourself | MIT |
+| **[pengby](https://github.com/pengby-ai/pengby)** | Pengby Agent, with Pengby CLI, Pengby Desktop, Pengby for Chrome, the server and the SDKs — free on your computer | Apache 2.0 |
+| **[pengby-router](https://github.com/pengby-ai/pengby-router)** | Pengby Router: a stateless, OpenAI-compatible router for every model provider, to host yourself | MIT |
 
 [Pengby Cloud](https://pengby.com/product/cloud) is the hosted service at pengby.com. Pengby for
 [iPhone and iPad](https://apps.apple.com/app/id6824975500) is free on the App Store, and [Android](https://pengby.com/product/android) is coming soon.
