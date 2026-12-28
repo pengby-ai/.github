@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://haarness.ai">
+  <a href="https://pengby.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Haarness — Open-source AI coding agent." src="assets/banner-light.png" width="100%">
+      <img alt="Pengby — Open-source AI coding agent." src="assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://haarness.ai"><b>haarness.ai</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://haarness.ai/docs"><b>Docs</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://haarness.ai/download"><b>Download</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://haarness.ai/pricing"><b>Pricing</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:admin@haarness.ai"><b>admin@haarness.ai</b></a>
+  <a href="https://pengby.com"><b>pengby.com</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pengby.com/docs"><b>Docs</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pengby.com/download"><b>Download</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pengby.com/pricing"><b>Pricing</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:admin@pengby.com"><b>admin@pengby.com</b></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <img alt="17 interface languages" src="https://img.shields.io/badge/languages-17-eae5dd?style=flat-square&labelColor=232120">
 </p>
 
-**Haarness is an open-source AI coding agent that works with any model.** It reads your code, makes the
+**Pengby is an open-source AI coding agent that works with any model.** It reads your code, makes the
 change, runs your tests and shows every step, and it asks before anything that matters. Use your ChatGPT or
 GitHub Copilot plan, a key for Claude, GPT, Gemini and more, or a model on your own machine.
 
@@ -27,48 +27,48 @@ GitHub Copilot plan, a key for Claude, GPT, Gemini and more, or a model on your 
 | **Terminal** | A quiet, keyboard-first terminal UI, and a CLI for scripts and CI |
 | **Desktop** | macOS, Windows and Linux, with diff review, a file editor, terminals and a built-in browser |
 | **Your editor** | Through the Agent Client Protocol, with the same chats everywhere |
-| **Your Chrome** | Haarness for Chrome lets agents work in your own signed-in Chrome — every site asks first |
+| **Your Chrome** | Pengby for Chrome lets agents work in your own signed-in Chrome — every site asks first |
 | **Cloud** | Sessions that keep going when you close the lid, schedules, one account for every model |
 | **Your product** | A versioned server API with TypeScript and Python SDKs |
-| **Your phone** | Follow every chat and approve from the Lock Screen or the notification shade: [Haarness for iPhone](https://apps.apple.com/app/haarness/id6824975500) is on the App Store, Android is coming soon |
+| **Your phone** | Follow every chat and approve from the Lock Screen or the notification shade: [Pengby for iPhone](https://apps.apple.com/app/id6824975500) is on the App Store, Android is coming soon |
 
 ### Install on macOS, Linux and Windows
 
 One command installs the terminal app and Desktop, and checks every download's SHA-256 first:
 
 ```sh
-curl -fsSL https://haarness.ai/install.sh | sh                      # macOS and Linux
-curl -fsSL https://haarness.ai/install.sh | sh -s -- --no-desktop   # without Desktop
+curl -fsSL https://pengby.com/install.sh | sh                      # macOS and Linux
+curl -fsSL https://pengby.com/install.sh | sh -s -- --no-desktop   # without Desktop
 ```
 
 ```powershell
-irm https://haarness.ai/install.ps1 | iex                                # Windows, in PowerShell
-$env:HAARNESS_NO_DESKTOP='1'; irm https://haarness.ai/install.ps1 | iex  # without Desktop
+irm https://pengby.com/install.ps1 | iex                              # Windows, in PowerShell
+$env:PENGBY_NO_DESKTOP='1'; irm https://pengby.com/install.ps1 | iex  # without Desktop
 ```
 
-Or download it from [haarness.ai/download](https://haarness.ai/download): `.dmg` or `.zip` for macOS,
+Or download it from [pengby.com/download](https://pengby.com/download): `.dmg` or `.zip` for macOS,
 `.AppImage` or `.deb` for Linux and `.exe` for Windows, each for Intel/AMD and ARM.
 
 ### Capable, and on your terms
 
-- **You decide what it may do.** Each chat is in Review, where Haarness asks before anything sensitive, or
+- **You decide what it may do.** Each chat is in Review, where Pengby asks before anything sensitive, or
   Auto, where a reviewer model answers routine requests and leaves the rest to you. Your rules are plain
   text you can read.
 - **See every step.** Every file it read, every command it ran and every change it made, in order, with
   what it cost.
 - **Any model.** Sign in with your ChatGPT, GitHub Copilot or xAI subscription, bring your own keys for
   OpenAI, Anthropic, Gemini, OpenRouter and dozens more, run models locally with Ollama or LM Studio — or
-  use one Haarness account for all of them.
+  use one Pengby account for all of them.
 
 ### Open at the core. Hosted when you want it.
 
 | Project | What it is | License |
 | --- | --- | --- |
-| **[haarness](https://github.com/haarness/haarness)** | The agent, terminal app, Desktop, server, SDKs and Haarness for Chrome — free on your computer | Apache 2.0 |
-| **[haarness-router](https://github.com/haarness/haarness-router)** | A stateless, OpenAI-compatible router for every model provider, to host yourself | MIT |
+| **[pengby](https://github.com/pengby-ai/pengby)** | The agent, terminal app, Desktop, server, SDKs and Pengby for Chrome — free on your computer | Apache 2.0 |
+| **[pengby-router](https://github.com/pengby-ai/pengby-router)** | A stateless, OpenAI-compatible router for every model provider, to host yourself | MIT |
 
-[Haarness Cloud](https://haarness.ai/product/cloud) is the hosted service at haarness.ai. Haarness for
-[iPhone and iPad](https://apps.apple.com/app/haarness/id6824975500) is free on the App Store, and [Android](https://haarness.ai/product/android) is coming soon.
-Questions? Write to us at **admin@haarness.ai**.
+[Pengby Cloud](https://pengby.com/product/cloud) is the hosted service at pengby.com. Pengby for
+[iPhone and iPad](https://apps.apple.com/app/id6824975500) is free on the App Store, and [Android](https://pengby.com/product/android) is coming soon.
+Questions? Write to us at **admin@pengby.com**.
 
-<sub>The Haarness name and logo are trademarks of the Haarness project.</sub>
+<sub>The Pengby name and logo are trademarks of the Pengby project.</sub>

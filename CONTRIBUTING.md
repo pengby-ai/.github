@@ -1,4 +1,4 @@
-# Contributing to Haarness
+# Contributing to Pengby
 
 Thanks for helping. Each repository explains its own setup and checks in its `CONTRIBUTING.md` or
 README; this page holds what is the same everywhere.
@@ -24,6 +24,6 @@ By participating you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md). 
 ## Licensing of contributions
 
 Unless you state otherwise, any contribution you intentionally submit for inclusion is licensed under
-the license of the repository you submit it to. The open-source `haarness` repository additionally asks
+the license of the repository you submit it to. The open-source `pengby` repository additionally asks
 you to sign off each commit under the [Developer Certificate of Origin](https://developercertificate.org/)
 (`git commit -s`).

@@ -1,6 +1,6 @@
 # Security policy
 
-This policy covers every repository in the [Haarness organization](https://github.com/haarness) that
+This policy covers every repository in the [Pengby organization](https://github.com/pengby-ai) that
 does not carry its own `SECURITY.md`.
 
 ## Reporting a vulnerability
@@ -11,7 +11,7 @@ Report it privately, by either:
 
 - GitHub's private vulnerability reporting on the affected repository
   (**Security → Report a vulnerability**), or
-- email to **admin@haarness.ai**.
+- email to **admin@pengby.com**.
 
 Include what we need to reproduce it: the project and version, the platform, the configuration involved
 (redact secrets), and the steps or a proof of concept. Tell us how you would like to be credited.
@@ -27,5 +27,5 @@ ask us not to. We will not take legal action against research done in good faith
 stay on your own installations and accounts, do not access or modify other people's data, and give us
 reasonable time to fix before disclosure.
 
-Haarness Cloud, the hosted service at haarness.ai, also publishes its disclosure policy at
-<https://haarness.ai/security>.
+Pengby Cloud, the hosted service at pengby.com, also publishes its disclosure policy at
+<https://pengby.com/security>.
