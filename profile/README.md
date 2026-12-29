@@ -2,7 +2,7 @@
   <a href="https://pengby.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Pengby — Open-source AI coding agent." src="assets/banner-light.png" width="100%">
+      <img alt="Pengby Agent — the open-source AI agent for code and everything else." src="assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
@@ -12,15 +12,23 @@
 </p>
 
 <p align="center">
-  <img alt="Runs on macOS, Linux and Windows" src="https://img.shields.io/badge/macOS_·_Linux_·_Windows-dba273?style=flat-square&labelColor=232120&label=runs%20on">
-  <img alt="17 interface languages" src="https://img.shields.io/badge/languages-17-eae5dd?style=flat-square&labelColor=232120">
+  <img alt="Runs on macOS, Linux and Windows" src="https://img.shields.io/badge/macOS_·_Linux_·_Windows-f59252?style=flat-square&labelColor=161c2a&label=runs%20on">
+  <img alt="17 interface languages" src="https://img.shields.io/badge/languages-17-e8edf5?style=flat-square&labelColor=161c2a">
 </p>
 
-**Pengby is an open-source AI coding agent that works with any model.** It reads your code, makes the
-change, runs your tests and shows every step, and it asks before anything that matters. Use your ChatGPT or
-GitHub Copilot plan, a key for Claude, GPT, Gemini and more, or a model on your own machine.
+**Pengby Agent is an open-source AI agent for code, research, files, browser tasks and recurring work.** Tell it
+what you need: it does the work, shows every step and asks before anything that matters. It remembers your
+projects, learns the skills you teach it and works with any model: your ChatGPT or GitHub Copilot plan, a key for
+Claude, GPT, Gemini and more, or a model on your own machine.
 
-### One agent. Everywhere you code.
+### What people hand it
+
+- **Code** — fix a failing test, build a feature, review a pull request, with diffs and test runs you can check
+- **Research and writing** — compare the options, read the sources, write the one-page brief
+- **Your browser** — look things up, fill in forms and fetch files in your own Chrome; every site asks first
+- **Recurring work** — a morning brief, a weekly report or a nightly check, in the cloud with your laptop closed
+
+### One agent. Everywhere you work.
 
 | Where | What you get |
 | --- | --- |
@@ -28,7 +36,7 @@ GitHub Copilot plan, a key for Claude, GPT, Gemini and more, or a model on your 
 | **Desktop** | macOS, Windows and Linux, with diff review, a file editor, terminals and a built-in browser |
 | **Your editor** | Through the Agent Client Protocol, with the same chats everywhere |
 | **Your Chrome** | Pengby for Chrome lets agents work in your own signed-in Chrome — every site asks first |
-| **Cloud** | Sessions that keep going when you close the lid, schedules, one account for every model |
+| **Cloud** | Work that keeps going when you close the lid, schedules, one account for every model |
 | **Your product** | A versioned server API with TypeScript and Python SDKs |
 | **Your phone** | Follow every chat and approve from the Lock Screen or the notification shade: [Pengby for iPhone](https://apps.apple.com/app/id6824975500) is on the App Store, Android is coming soon |
 
